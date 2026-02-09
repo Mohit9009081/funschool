@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@theme {
+    --font-lato: "Lato", sans-serif;   
+    --font-Bubblegum-sans: "Bubblegum Sans", cursive;
+    --font-weight: 900;
+}
